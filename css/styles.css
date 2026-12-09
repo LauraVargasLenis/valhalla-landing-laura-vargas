@@ -158,7 +158,13 @@ nav{
 }
 
 
+/* TARJETAS*/
 
+.card {
+    border-radius: var(--radius-card);
+    background-color: var(--color-surface);
+    padding: 15px;
+}
 
 
 
