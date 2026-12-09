@@ -11,4 +11,8 @@ Los span de color accent y texto on-accent
 # PROMPT 2
 Cómo hacer un carrousel que se deborda de la vista principal con css/tailwind?
 
-Respuesta de la IA
+Respuesta de la IA:
+Un div que contiene el subtitulo con los span de las flechas, hay flechas para cada tarjeta indicando si se puede desplazar más o no
+y otro div que tiene las tarjetas
+
+Cambio de colores, y adecué las tarjetas a la clase .card del css
