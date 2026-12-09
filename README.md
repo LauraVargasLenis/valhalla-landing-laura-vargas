@@ -1,14 +1,10 @@
 
-# 🚀 [Nombre del proyecto]
+# Valhalla-landing
 
 ## 📖 Descripción
 
-[Nombre del proyecto] es un sitio web desarrollado como parte 
-del proceso de formación en desarrollo de software de RIWI.
-
-El proyecto tiene como propósito [describir el propósito], 
-implementando buenas prácticas de desarrollo frontend, 
-HTML semántico y diseño responsive.
+Sitio web de valhalla diseñado como prueba frontend coder junior de Riwi
+https://lauravargaslenis.github.io/valhalla-landing-laura-vargas/
 
 ## 🎯 Objetivo
 
@@ -21,7 +17,6 @@ y el diseño de referencia establecidos.
 - HTML5: estructura semántica.
 - CSS3: estilos y personalización visual.
 - Tailwind CSS: maquetación y diseño responsive.
-- Bootstrap: componentes y utilidades CSS.
 - Google Fonts: tipografía.
 - Git y GitHub: control de versiones.
 
@@ -33,7 +28,7 @@ y el diseño de referencia establecidos.
 - Menú de navegación adaptable.
 - Sistema de diseño mediante variables CSS.
 - Componentes reutilizables.
-- Estados interactivos: hover, active y focus.
+- Estados interactivos: hover y focus.
 - Formularios con validación.
 - Código organizado y documentado.
 
@@ -44,6 +39,7 @@ nombre-proyecto/
 │
 ├── index.html
 ├── README.md
+├── PROMOT.md
 │
 ├── src/
 │   └── input.css
@@ -51,25 +47,26 @@ nombre-proyecto/
 └── assets/
     ├── img/
     ├── icons/
-    └── fonts/
+
 ```
 
 ## 🎨 Sistema de diseño
 
 ### Paleta de colores
 
-| Color | Código HEX | Uso |
-|-------|------------|-----|
-| Primario | #XXXXXX | Elementos principales |
-| Secundario | #XXXXXX | Elementos secundarios |
-| Acento | #XXXXXX | Botones y destacados |
-| Fondo | #XXXXXX | Fondo general |
-| Texto | #XXXXXX | Contenido |
+| Color | Código HEX |
+|-------|------------|
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+    --color-accent: #D6F98A;
+    --color-text: #FFFFFF;
+    --color-muted: #8A93A6;
+    --color-on-accent: #0D121C;
+    --color-error: #FF6B6B;
+    --radius-pill: 999px;
+    --radius-card: 24px;
 
-### Tipografía
-
-- Fuente principal: [Nombre de la fuente].
-- Fuente secundaria: [Si aplica].
 
 ## 📱 Diseño responsive
 
@@ -82,59 +79,14 @@ adaptándose progresivamente a diferentes dispositivos.
 | Tablet | Desde 768 px |
 | Desktop | Desde 1024 px |
 
-## 🚀 Ejecución del proyecto
 
-1. Clonar el repositorio:
 
-```bash
-git clone https://github.com/LauraVargasLenis/REPOSITORIO.git
-```
-
-2. Ingresar a la carpeta del proyecto:
-
-```bash
-cd nombre-proyecto
-```
-
-3. Abrir en Visual Studio Code:
-
-```bash
-code .
-```
-
-4. Ejecutar el archivo index.html mediante Live Server 
-   o directamente desde el navegador.
-
-## 📸 Vista previa
-
-### Desktop
-
-![Desktop](./assets/img/desktop.png)
-
-### Mobile
-
-![Mobile](./assets/img/mobile.png)
-
-## 🌐 Despliegue
-
-[Visualizar proyecto](URL_GITHUB_PAGES)
-
-## ✅ Buenas prácticas implementadas
-
-- Uso de etiquetas semánticas.
-- Separación de estructura y estilos.
-- Nombres de clases descriptivos.
-- Reutilización de componentes.
-- Accesibilidad web.
-- Diseño adaptable.
-- Organización de archivos.
-- Control de versiones.
 
 ## 👩‍💻 Autora
 
 - **Nombre:** Laura Vargas Lenis
-- **Rol:** Coder Junior
-- **Clan:** [Nombre del clan]
+- **Rol:** Coder
+- **Clan:** Turing
 - **Institución:** RIWI
 - **GitHub:** [LauraVargasLenis](https://github.com/LauraVargasLenis)
 
