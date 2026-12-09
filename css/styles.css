@@ -71,11 +71,21 @@ nav{
     gap: 24px;
     padding: 80px 20px;
     
-    background: radial-gradient(
-        ellipse at top left,
-        rgba(214, 249, 138, 0.15),
-        transparent 60%
-    );
+    background:
+        radial-gradient(
+            ellipse at top left,
+            rgba(207, 241, 132, 0.12),
+            transparent 60%
+        ),
+        repeating-linear-gradient(
+            60deg,
+            transparent 0px,
+            transparent 39px,
+            rgba(214, 249, 138, 0.05) 39px,
+            rgba(214, 249, 138, 0.05) 40px
+        );
+
+    
 }
 
 .portada h1 {
