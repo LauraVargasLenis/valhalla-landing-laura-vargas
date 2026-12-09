@@ -20,13 +20,13 @@
             theme: {
                 extend: {
                     colors: {
-                        fondo: "var(--color-bg)",
-                        tarjeta: "var(--color-surface)",
+                        bg: "var(--color-bg)",
+                        surface: "var(--color-surface)",
                         footer: "var(--color-footer)",
-                        acento: "var(--color-accent)",
+                        accent: "var(--color-accent)",
                         texto: "var(--color-text)",
-                        secundario: "var(--color-muted)",
-                        oscuro: "var(--color-on-accent)",
+                        muted: "var(--color-muted)",
+                        onaccent: "var(--color-on-accent)",
                         error: "var(--color-error)"
                     },
                     fontFamily: {
@@ -58,7 +58,7 @@
             </summary>
 
             <nav aria-label="Navegación principal">
-                <ul class="flex flex-col gap-2 mt-5">
+                <ul class="list-none flex flex-col gap-2 mt-5">
                     <li><a href="#home" class="nav-link">Inicio</a></li>
                     <li><a href="#about" class="nav-link">Nosotros</a></li>
                     <li><a href="#services" class="nav-link">Servicios</a></li>
@@ -69,7 +69,7 @@
         </details>
 
         <nav aria-label="Navegación principal" class="hidden lg:block">
-            <ul class="flex items-center gap-6 text-muted ">
+            <ul class="list-none flex items-center gap-6 text-muted ">
                 <li><a href="#home" class="nav-link">Inicio</a></li>
                 <li><a href="#about" class="nav-link">Nosotros</a></li>
                 <li><a href="#services" class="nav-link">Servicios</a></li>
@@ -109,7 +109,7 @@
             <div class="space-y-3">
                 <span class="indicador-section py-1 px-3">Nosotros</span>
                 <h2>El mejor lugar para auditar tu software</h2>
-                <p>
+                <p class="text-sm">
                     Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
                     vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
                     concretos para corregir.
@@ -118,41 +118,55 @@
             </div>
 
 
-            <img class="mt-3 w-64 rounded-xl" src="assets/img/portada.png" alt="Persona programando frente a un computador">
+            <img class="mt-3 w-64 rounded-xl" src="assets/img/portada.png"
+                alt="Persona programando frente a un computador">
         </section>
 
         <br>
 
-        <section id="services" class="services">
-            <div class="services-content">
-                <span class="section-tag">Cómo funciona</span>
+        <section id="services" class="services px-20 py-5">
+            <div class="services-content space-y-3">
+                <span class="indicador-section py-1 px-3">Cómo funciona</span>
                 <h2>Acompañamos a equipos en toda Latinoamérica</h2>
-                <p>
+                <p class="text-muted text-sm">
                     Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
                     mientras crecen.
                 </p>
             </div>
 
-            <ul class="services-list">
-                <li class="service-item">
-                    <img class="service-icon" src="assets/icons/publishing.svg" alt="">
-                    <div>
+            <ul class="list-none space-y-3 mt-3">
+                <li class="grid grid-cols-2">
+                    <div class="w-10 h-10 bg-accent rounded-full flex items-center justify-center">
+                        <link rel="stylesheet"
+                            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=vital_signs" />
+                        <span class="material-symbols-outlined">
+                            vital_signs
+                        </span>
+                    </div>
+
+                    <div class="">
                         <h3>Publicación</h3>
-                        <p>Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
+                        <p class="text-muted text-sm">Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
                     </div>
                 </li>
-                <li class="service-item">
-                    <img class="service-icon" src="assets/icons/analytics.svg" alt="">
+                <li class="grid grid-cols-2">
+                    <div class="w-10 h-10 bg-accent rounded-full flex items-center justify-center">
+                        <img class="service-icon" src="assets/icons/analytics.svg" alt="">
+                    </div>
+
                     <div>
                         <h3>Analítica</h3>
-                        <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+                        <p class="text-muted text-sm">Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
                     </div>
                 </li>
-                <li class="service-item">
-                    <img class="service-icon" src="assets/icons/support.svg" alt="">
+                <li class="grid grid-cols-2">
+                    <div class="w-10 h-10 bg-accent rounded-full flex items-center justify-center">
+                        <img src="assets/icons/support.svg" alt="" class="w-5 h-5">
+                    </div>
+
                     <div>
                         <h3>Acompañamiento</h3>
-                        <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+                        <p class="text-muted text-sm">Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
                     </div>
                 </li>
             </ul>
@@ -194,7 +208,7 @@
 
 
         <section id="testimonials" class="testimonials">
-            <span class="section-tag">Testimonios</span>
+            <span class="indicador-section py-1 px-3">Testimonios</span>
             <h2>Lo que dicen nuestros clientes</h2>
 
             <!-- Carrusel: aplicar overflow-x y scroll-snap desde CSS -->

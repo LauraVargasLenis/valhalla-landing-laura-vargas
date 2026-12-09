@@ -19,7 +19,7 @@
 ========================= */
 * {
     margin: 0;
-    padding: 0;
+    padding: 0px;
     box-sizing: border-box;
 }
 
@@ -70,7 +70,7 @@ nav{
     text-align: center;
     gap: 24px;
     padding: 80px 20px;
-    min-height: 65vh;
+    
     background: radial-gradient(
         ellipse at top left,
         rgba(214, 249, 138, 0.15),
@@ -146,12 +146,16 @@ nav{
     border-radius: 10px;
 }
 
+/* ABOUT */
 .about button {
     background-color: var(--color-accent);
     color: var(--color-on-accent);
     border-radius: 15px;
 }
 
+.about p {
+    color: var(--color-muted);
+}
 
 
 
