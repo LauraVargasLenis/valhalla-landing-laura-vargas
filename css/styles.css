@@ -41,3 +41,170 @@ img {
     display: block;
 }
 
+button, input, select, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+
+/* HOME */
+nav{
+    text-decoration: none;
+    list-style: none;
+}
+
+/*HERO*/
+.portada {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+    padding: 80px 20px;
+    min-height: 65vh;
+    background: radial-gradient(
+        ellipse at top left,
+        rgba(214, 249, 138, 0.15),
+        transparent 60%
+    );
+}
+
+.portada h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.15;
+    max-width: 1000px;
+}
+
+.portada h1 span {
+    color: var(--color-accent);
+}
+
+.portada p {
+    color: var(--color-muted);
+    font-size: 1rem;
+    max-width: 600px;
+}
+
+/* Formulario */
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.subscribe-form input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 20px;
+    background-color: transparent;
+    color: var(--color-text);
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius-pill);
+}
+
+.subscribe-form input::placeholder {
+    color: var(--color-muted);
+}
+
+.subscribe-form button {
+    padding: 12px 24px;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border: none;
+    border-radius: var(--radius-pill);
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: #BFE66D;
+}
+
+.subscribe-form input:not(:placeholder-shown):invalid {
+    border-color: var(--color-error);
+    box-shadow: 0 0 0 1px var(--color-error);
+}
+
+
+/* indicadores de sección*/
+
+.indicador-section {
+    color: var(--color-accent);
+    background-color: var(--color-surface);
+    border-radius: 10px;
+}
+
+.about button {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border-radius: 15px;
+}
+
+
+
+
+
+
+
+
+
+/* =========================
+   TABLET
+========================= */
+/*@media (min-width: 768px) {
+    .hero {
+        padding: 100px 40px;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .subscribe-form {
+        flex-direction: row;
+        align-items: center;
+        border: 1px solid var(--color-muted);
+        border-radius: var(--radius-pill);
+        padding: 4px;
+        gap: 0;
+    }
+
+    .subscribe-form input {
+        flex: 1;
+        border: none;
+    }
+
+    .subscribe-form button {
+        flex-shrink: 0;
+    }
+}
+
+/* =========================
+   DESKTOP
+========================= */
+/*@media (min-width: 1024px) {
+    .hero {
+        padding: 120px 60px;
+        min-height: 75vh;
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+    }
+}

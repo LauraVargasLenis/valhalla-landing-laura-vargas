@@ -45,60 +45,80 @@
 
 
 <body>
-    <header id="home" class="header">
+    <header id="home" class="flex justify-between items-center sticky p-5">
         <a href="#home" class="logo">Valhalla</a>
 
-        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-controls="main-navigation">
-        <label for="menu-toggle" class="menu-label">Menú</label>
+        <details class="lg:hidden">
+            <summary class="flex justify-center items-center
+                            ml-auto w-11 h-11 cursor-pointer
+                            list-none border border-border
+                            rounded-lg">
+                <span aria-hidden="true" class="text-2xl">☰</span>
+                <span class="sr-only">Menú de navegación</span>
+            </summary>
 
-        <nav id="main-navigation" class="navigation" aria-label="Navegación principal">
-            <ul class="nav-list">
-                <li><a href="#home">Inicio</a></li>
-                <li><a href="#about">Nosotros</a></li>
-                <li><a href="#services">Servicios</a></li>
-                <li><a href="#faq">Preguntas</a></li>
-                <li><a href="#testimonials">Testimonios</a></li>
+            <nav aria-label="Navegación principal">
+                <ul class="flex flex-col gap-2 mt-5">
+                    <li><a href="#home" class="nav-link">Inicio</a></li>
+                    <li><a href="#about" class="nav-link">Nosotros</a></li>
+                    <li><a href="#services" class="nav-link">Servicios</a></li>
+                    <li><a href="#faq" class="nav-link">Preguntas</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonios</a></li>
+                </ul>
+            </nav>
+        </details>
+
+        <nav aria-label="Navegación principal" class="hidden lg:block">
+            <ul class="flex items-center gap-6 text-muted ">
+                <li><a href="#home" class="nav-link">Inicio</a></li>
+                <li><a href="#about" class="nav-link">Nosotros</a></li>
+                <li><a href="#services" class="nav-link">Servicios</a></li>
+                <li><a href="#faq" class="nav-link">Preguntas</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonios</a></li>
             </ul>
         </nav>
+
     </header>
 
     <main>
 
-        <section id="portda" class="portada">
-            <h1>
-                <span>Soluciones inteligentes para hacer crecer</span>
-                tu negocio en línea
-            </h1>
+        <section id="portada" class="portada">
+            <div class="p-10 space-y-4">
+                <h1>
+                    <span>Soluciones inteligentes para hacer crecer</span>
+                    tu negocio en línea
+                </h1>
 
-            <p>
-                Auditamos tu código, detectamos riesgos antes de que lleguen
-                a producción y te ayudamos a lanzar software confiable.
-            </p>
+                <p>
+                    Auditamos tu código, detectamos riesgos antes de que lleguen
+                    a producción y te ayudamos a lanzar software confiable.
+                </p>
 
-            <form class="subscribe-form" action="#portada">
-                <label for="portada-email" class="sr-only">Correo electrónico</label>
-                <input type="email" id="portada-email" name="email" placeholder="correo@ejemplo.com"
-                    autocomplete="email" required>
-                <button type="submit">Suscribirme</button>
-            </form>
+                <form class="subscribe-form" action="#portada">
+                    <label for="portada-email" class="sr-only">Correo electrónico</label>
+                    <input type="email" id="portada-email" name="email" placeholder="correo@ejemplo.com"
+                        autocomplete="email" required>
+                    <button type="submit">Suscribirme</button>
+                </form>
+            </div>
+
         </section>
 
-        <br>
 
-        <section id="about" class="about">
-            <div class="about-content">
-                <span class="section-tag">Nosotros</span>
+        <section id="about" class="about px-20 py-5 grid grid-cols-1 lg:grid-cols-2 gap-10 justify between">
+            <div class="space-y-3">
+                <span class="indicador-section py-1 px-3">Nosotros</span>
                 <h2>El mejor lugar para auditar tu software</h2>
                 <p>
                     Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
                     vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
                     concretos para corregir.
                 </p>
-                <a href="#services" class="about-link">Conoce más →</a>
+                <a href="#services"><button type="button" class="px-3 py-1 mt-3">Conoce más →</button></a>
             </div>
 
 
-            <img class="about-image" src="assets/img/portada.png" alt="Persona programando frente a un computador">
+            <img class="mt-3 w-64 rounded-xl" src="assets/img/portada.png" alt="Persona programando frente a un computador">
         </section>
 
         <br>
@@ -211,8 +231,8 @@
                             <p>Líder de producto</p>
                         </div>
                     </div>
-                        <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde
-                            el día uno.</p>
+                    <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde
+                        el día uno.</p>
                 </article>
             </div>
 
